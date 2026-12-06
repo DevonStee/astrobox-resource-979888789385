@@ -111,6 +111,16 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "LED LED Wall",
+        "description": "LED WALL — yellow light-wall face, large pixel digits\nOriginal — LED jump, Xiaomi Smart Band face. Square LED pixels press in, along the edge... \nSmall yellow squares form a wall of lights with giant cut-out digits; a dim light on the outer ring moves one step each second. The AOD keeps only dark-yellow digits\nFeel free to follow me on Xiaohongshu (RedNote) @叫我Brin就好. I'll mainly update resources on the AstroBox platform\nPaid face resources will be updated later through the Afdian platform built into AstroBox\nCurrently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6\nUpdate: added a REDMI Watch 6 version"
+      },
+      "ja": {
+        "name": "LED ウォール LED Wall",
+        "description": "LED WALL — 黄色いライトウォール文字盤、大きなピクセル数字\nオリジナル — LED jump、Xiaomi Smart Band 文字盤。四角い LED ピクセルが押し込まれ、縁に沿って... \n黄色い小さな四角が組み合わさって光の壁になり、大きな抜き文字の数字が浮かびます。外周では暗い光がひとつ、1 秒ごとに進みます。常時表示(AOD)では暗い黄色の数字だけが残ります\n小紅書（RedNote）で @叫我Brin就好 をフォローしてもらえると嬉しいです。リソースは主に AstroBox で更新していきます\n今後、有料文字盤のリソースは AstroBox に組み込まれた Afdian を通じて更新していきます\n現在 Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6 に対応しています\n更新：REDMI Watch 6 版を追加しました"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
